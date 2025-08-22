@@ -1,0 +1,19 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "title": "another title",
+      "likes": 8
+    },
+    {
+      "id": "802b",
+      "title": "new post title",
+      "likes": 0
+    },
+    {
+      "id": "3716",
+      "title": "Nextjs ",
+      "likes": 4
+    }
+  ]
+}
